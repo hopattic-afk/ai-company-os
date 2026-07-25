@@ -1,6 +1,7 @@
 param(
   [string]$CodexHome = "$env:USERPROFILE\.codex",
-  [string]$ProjectPath = "C:\Users\12505\OneDrive\Desktop\Jarvis\Kipreh"
+  [Parameter(Mandatory = $true)]
+  [string]$ProjectPath
 )
 
 $ErrorActionPreference = "Stop"

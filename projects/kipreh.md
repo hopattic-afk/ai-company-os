@@ -1,11 +1,11 @@
 # Kipreh
 
 - Status: active / launch preparation
-- Local repository: `C:\\Users\\12505\\OneDrive\\Desktop\\Jarvis\\Kipreh`
-- GitHub repository: confirm remote before recording
+- Local repository: configured in the Codex saved projects; verify the local checkout before starting a mission
+- GitHub repository: `https://github.com/hopattic-afk/Kipreh.git`
 - Current mission: establish baseline, then prepare internal TestFlight readiness
 - Approval gates: deployment, migrations, deletion, external publication, spending, merge, credentials, TestFlight submission
-- Last reviewed: 2026-07-11
+- Last reviewed: 2026-07-25
 
 ## Priorities
 

@@ -24,7 +24,7 @@ The management layer for Codex missions across multiple product repositories.
 
 ```powershell
 Set-ExecutionPolicy -Scope Process Bypass
-.\scripts\install-company-agents.ps1
+.\scripts\install-company-agents.ps1 -ProjectPath "<local product repository path>"
 .\scripts\verify-company-agents.ps1
 ```
 
@@ -41,3 +41,7 @@ Restart Codex after changing global configuration.
 7. Atlas prepares a draft pull request; the owner approves merge or deployment.
 
 Runtime note: custom role names may not be accepted as direct `agent_type` values. Atlas can use standard subagents and assign the corresponding role instructions explicitly; this is the verified working path.
+
+## Project inventory
+
+Current product repository paths, remotes, and retired workspaces are recorded in `projects/README.md`.
