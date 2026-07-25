@@ -1,11 +1,11 @@
 # Kingshot Discord Bot
 
 - Status: active
-- Local repository: confirm in the product workspace
-- GitHub repository: Kingshot Reminder repository; confirm exact URL
+- Local repository: configured in the Codex saved projects; verify the local checkout before starting a mission
+- GitHub repository: `https://github.com/hopattic-afk/Kingshot-reminder.git`
 - Current mission: not assigned
 - Approval gates: production deployment, external Discord messages, spending, merge, credentials, permissions, and secrets
-- Last reviewed: 2026-07-11
+- Last reviewed: 2026-07-25
 
 ## Purpose
 
